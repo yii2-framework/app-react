@@ -64,20 +64,18 @@ docker compose up --detach --wait
 
 For Apache, FrankenPHP or RoadRunner, replace `nginx` with the layer that the
 [README of `yii2-framework/app`](https://github.com/yii2-framework/app#create-your-own) gives for that server; the
-[Cookbook](docs/cookbook.md) changes the server of a clone.
+[Change an application with scaffold](https://yii2-framework.github.io/docs/change-application/) changes the server of a
+clone.
 
 ## Documentation
 
-- 🍳 [Cookbook](docs/cookbook.md): change the web server of a clone, switch the frontend to Vue or Bootstrap, and add
-  PHP extensions, Xdebug on every request or PhpStorm.
+- 🍳 [Change an application with scaffold](https://yii2-framework.github.io/docs/change-application/): change the web
+  server or the frontend of a clone, and add PHP extensions, Xdebug on every request or PhpStorm.
 - 🚀 [Create an application with the installer](https://yii2-framework.github.io/docs/create-application/)
 - 🧱 [Starter](https://yii2-framework.github.io/docs/development-tools/starter/),
   [Starter Frontend](https://yii2-framework.github.io/docs/development-tools/starter-frontend/) and
   [Starter Runtime](https://yii2-framework.github.io/docs/development-tools/starter-runtime/): what each layer ships and
   its settings.
-
-Formerly `yii2-extensions/app-inertia-react`; that code stays at commit
-[`1a9dd88`](https://github.com/yii2-framework/app-react/commit/1a9dd88baa8db80beed96c3a8c3fa9e29ffa178c).
 
 ## Package information
 
