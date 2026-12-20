@@ -77,11 +77,6 @@ clone.
   [Starter Runtime](https://yii2-framework.github.io/docs/development-tools/starter-runtime/): what each layer ships and
   its settings.
 
-Formerly `yii2-extensions/app-inertia-react`; that code stays at commit
-[`1a9dd88`](https://github.com/yii2-framework/app-react/commit/1a9dd88baa8db80beed96c3a8c3fa9e29ffa178c). It had what
-the layers do not: the Codeception unit, functional and acceptance suites, PHPStan, ECS and Composer Require Checker
-with the workflows that ran them, and Rector.
-
 ## Package information
 
 [![PHP](https://img.shields.io/badge/%3E%3D8.3-777BB4.svg?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/releases/8.3/en.php)
